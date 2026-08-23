@@ -8,7 +8,7 @@
 
 ---
 
-🧭 &nbsp;Engineering Manager leading teams of humans and AI agents  
+🧭 &nbsp;Senior Engineering Manager leading teams of humans and AI agents  
 ⚡ &nbsp;Deep in MCP servers, agent workflows, and Claude Code skills  
 🔬 &nbsp;This profile is my lab — expect rough edges and active experiments  
 
